@@ -6,7 +6,7 @@
 
 <h2 data-importer="text" align="left">🚀 About Me:</h2>
 <br>
-<p data-importer="text" align="left">🔭 I’m Developer Web<br>👨‍🎓 I’m currently studying at Instituto ISIL.<br>🤓 Always learning new things.<br>💬 Ask me about anything, I love to answer!<br>🏆Feel free to contact me on LinkedIn .</p>
+<p data-importer="text" align="left">🔭 I’m Developer FullStack<br>🤓 Always learning new things.<br>💬 Ask me about anything, I love to answer!<br>🏆Feel free to contact me on LinkedIn .</p>
 
 ###
 <br>
